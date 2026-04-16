@@ -1,0 +1,1 @@
+# Carga_automatica_Supabase
